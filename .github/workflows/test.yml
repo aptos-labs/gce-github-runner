@@ -16,7 +16,7 @@ jobs:
       label: ${{ steps.create-runner.outputs.label }}
     steps:
       - id: create-runner
-        uses: related-sciences/gce-github-runner@main
+        uses: related-sciences/gce-github-runner@ef1c8c958301f8e3f6ae247151b6e5fc3501f1d1 # main
         with:
           token: ${{ secrets.GH_SA_TOKEN }}
           project_id: ${{ secrets.GCP_PROJECT_ID }}
