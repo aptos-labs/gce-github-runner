@@ -30,6 +30,9 @@ on:
         default: "false"
         required: true
 
+permissions:
+  contents: read
+
 jobs:
   create-runner:
     runs-on: ubuntu-latest
